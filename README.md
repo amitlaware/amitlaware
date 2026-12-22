@@ -92,25 +92,7 @@
 
 ---
 
-## Contact
 
-- **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN_USERNAME](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME)
-- **GitHub:** [github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
-- **Email:** [YOUR_EMAIL@example.com](mailto:YOUR_EMAIL@example.com)
 ```
 
 ---
-
-## How to Customize & Add to Your GitHub Profile
-
-1. **Replace Placeholders:**
-   - `YOUR_GITHUB_USERNAME` → Your actual GitHub username (used in badges, project links, and GitHub stats/streak widgets).
-   - `YOUR_LINKEDIN_USERNAME` → Your LinkedIn profile slug.
-   - `YOUR_EMAIL@example.com` → Your professional email address.
-   - `NEPHRACARE_REPO`, `ALZHEIMERS_REPO`, `WANDERSTAY_REPO`, `HEALTHCARE_BLOCKCHAIN_REPO`, `DEFENDHER_REPO`, `AGRINEXUS_REPO` → Actual repository names (or remove the repository line if a project is private).
-
-2. **Add to Your GitHub Profile:**
-   - Create a new public repository on GitHub named **exactly the same as your GitHub username** (e.g., `amitlaware/amitlaware`).
-   - Initialize it with a `README.md` file.
-   - Paste the Markdown code above into `README.md` and commit the changes.
-   - GitHub will automatically display it at the top of your profile page.
