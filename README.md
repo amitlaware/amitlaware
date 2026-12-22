@@ -1,4 +1,4 @@
-```markdown
+
 <div align="center">
 
 # Amit Laware
@@ -77,4 +77,4 @@ Smart agriculture system developed for Smart India Hackathon (SIH).
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight" alt="GitHub Streak" />
 </div>
-```
+
